@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume | Anubhav Sinha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<nav><a href="index.html">home</a><a href="resume.html" aria-current="page">resume</a></nav>
+<main>
+  <!-- Edit freely: copy a <div class="entry"> block to add a role or project, copy an <li> line to add a bullet. -->
+  <h1>Anubhav Sinha</h1>
+  <p class="sub"><a href="mailto:anubhavsin2020@gmail.com">email</a> / <a href="https://www.linkedin.com/in/anubhav-sinha-05588227a/">linkedin</a> / <a href="https://github.com/anubhavsinha201">github</a></p>
+
+  <section>
+    <h2>education</h2>
+    <div class="entry">
+      <div class="row"><b>National Institute of Technology, Tiruchirappalli</b><span>Tamil Nadu, India</span></div>
+      <div class="row"><i>B.Tech, Electrical and Electronics Engineering</i><span>2025 &ndash; 2029 (expected)</span></div>
+      <ul>
+        <li>Coursework: Linear Algebra &amp; Multivariable Calculus; Differential Equations &amp; Complex Analysis; Circuit Theory; Theoretical Physics.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>research experience</h2>
+    <div class="entry">
+      <div class="row"><b>Undergraduate Research Assistant</b><span>Aug 2026 &ndash; Present</span></div>
+      <p class="sub">NIT Trichy | Supervisor: Prof. Avik Hati</p>
+      <ul>
+        <li>Research focus: computer vision, visual interpretability, and alignment for causal models.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row"><b>Undergraduate Research Assistant</b><span>May 2026 &ndash; Jul 2026</span></div>
+      <p class="sub">NIT Trichy | Supervisor: Prof. Sishaj P. Simon</p>
+      <ul>
+        <li>Implemented Central Difference Convolution (CDC) in PyTorch and integrated it into a DepthNet-style fully convolutional backbone for face anti-spoofing.</li>
+        <li>Built a depth-supervised pipeline with pseudo-depth targets for live faces and zero-depth targets for spoof samples, combining mean squared error and Contrastive Depth Loss.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>selected projects</h2>
+    <div class="entry">
+      <div><b>ArogyaX</b> | Mobile ECG Classification for Rural Health Screening</div>
+      <ul>
+        <li>Built a supervised ECG classifier using a 1D CNN with residual skip connections and the CinC 2017 dataset; adapted processing to 30-second signal windows.</li>
+        <li>Applied post-training quantization for mobile deployment in a door-to-door screening prototype.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div><b>HydroMind Sentinel</b> | Flood Forecasting &amp; Sewer Hazard Monitoring</div>
+      <ul>
+        <li>Built a two-stage pipeline using ESP32 ultrasonic data: ARIMAX(1,1,1) with rainfall and methane covariates for water-level forecasting, followed by calibrated XGBoost for four risk levels; used TimeSeriesSplit validation.</li>
+        <li>Automated alerts with n8n, Gemini reports, Sarvam AI Telugu speech synthesis, and Twilio SMS/voice; measured 3.4-second detection-to-notification latency.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div><b>SAAK-Guard</b> | Wearable Distress Detection &amp; Audio/Video Streaming</div>
+      <ul>
+        <li>Led execution with three teammates during a 48-hour finale; trained a YAMNet-based audio model and deployed an int8 TFLite model on ESP32-S3 with inference below 50 ms.</li>
+        <li>Developed a Railway-hosted WebSocket backend for 10 FPS MJPEG video and 16 kHz PCM audio; co-developed dual-core FreeRTOS firmware coordinating inference and streaming.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div><b>AegisVox</b> | Voice-Gated Wallet Prototype on Ethereum Sepolia</div>
+      <ul>
+        <li>Developed backend and infrastructure, integrated features, and debugged a prototype with client-side voice verification, ECDSA authorization, and expiring session keys.</li>
+        <li>Contributed to single-use spoken challenges, five-minute expiry, and timelocked guardian recovery; kept biometric processing local and published only SHA-256 commitments on-chain.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>certificates &amp; achievements</h2>
+    <ul>
+      <li>PEC Hacks 4.0 &ndash; ArogyaX: Team Top 5 and ElevenLabs Track Prize; INR 60,000 total prizes; 50 finalists from 3,500+ teams.</li>
+      <li>HackPrix Season 3, 2026 &ndash; HydroMind Sentinel: Team 1st Place, Hardware/IoT Track.</li>
+      <li>NMIT Hacks 2026 &ndash; SAAK-Guard: Team Overall Top 10; 64 finalist teams, 7,100+ registrations.</li>
+      <li>Ethereum Build Sprint, NIT Trichy &ndash; AegisVox: Team 1st Place.</li>
+      <li>DeepLearning.AI: Convolutional Neural Networks (Mar 2026); Structuring Machine Learning Projects (Jan 2026); Neural Networks and Deep Learning (Nov 2025).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>technical skills</h2>
+    <ul>
+      <li><b>Languages:</b> Python, C</li>
+      <li><b>ML &amp; Data:</b> PyTorch, TensorFlow, TensorFlow Lite, scikit-learn, XGBoost, NumPy, SciPy, Librosa</li>
+      <li><b>Embedded &amp; Systems:</b> ESP32-S3, Raspberry Pi, FreeRTOS, WebSockets</li>
+      <li><b>Tools &amp; Platforms:</b> Docker, Railway, Render, n8n, MongoDB</li>
+    </ul>
+  </section>
+</main>
+</div>
+</body>
+</html>

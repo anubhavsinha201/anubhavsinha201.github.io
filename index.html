@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anubhav Sinha</title>
+<meta name="description" content="Anubhav Sinha, undergraduate researcher at NIT Tiruchirappalli working on computer vision, interpretability, and deep learning on edge hardware.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<nav><a href="index.html" aria-current="page">home</a><a href="resume.html">resume</a></nav>
+<main>
+  <h1>Anubhav Sinha</h1>
+  <div class="intro">
+    <div>
+      <p>I am an undergraduate student in Electrical and Electronics Engineering at <a href="https://www.nitt.edu/">NIT Tiruchirappalli</a>, where I work as a research assistant with Prof. Avik Hati on computer vision, visual interpretability, and alignment for causal models.</p>
+      <p>Previously, I worked with Prof. Sishaj P. Simon on face anti-spoofing, studying what post-training quantization does to Central Difference Convolution networks running on edge devices.</p>
+      <p>Outside the lab, I build systems that put neural networks on small hardware: FPGAs, ESP32 microcontrollers, and phones with no network. A few of them have won hackathons.</p>
+      <p class="contact"><a href="mailto:anubhavsin2020@gmail.com">email</a> / <a href="resume.html">cv</a> / <a href="https://www.linkedin.com/in/anubhav-sinha-05588227a/">linkedin</a> / <a href="https://github.com/anubhavsinha201">github</a></p>
+    </div>
+    <!-- to add your photo, replace the next line with: <img class="photo" src="images/profile.jpg" alt="Anubhav Sinha"> -->
+    <div class="photo" aria-hidden="true"></div>
+  </div>
+
+  <section>
+    <h2>projects</h2>
+    <p class="blurb">My interests lie in computer vision, interpretability, and efficient deep learning on edge hardware.</p>
+    <div class="projects">
+
+      <article class="project">
+        <div class="thumb"><img src="images/ptq-cdcn.png" alt="Depth map predicted by CDCN++ for a live face"></div>
+        <div>
+          <a class="title" href="https://github.com/anubhavsinha201/PTQcdcn-">Post-Training Quantization of CDCN++ for Face Anti-Spoofing on the Edge</a>
+          <p><b>Anubhav Sinha</b>, Sishaj P. Simon</p>
+          <p><em>Research internship, NIT Trichy</em>, 2026</p>
+          <p class="links"><a href="https://github.com/anubhavsinha201/PTQcdcn-">code</a></p>
+          <p class="desc">We train CDCN++ with depth supervision on CelebA-Spoof and compress it four ways with TensorFlow Lite post-training quantization. Dynamic-range INT8 makes the model 10.6&times; smaller and 2.6&times; faster on CPU at no accuracy cost, while full-integer INT8 collapses it (ACER 0.05% &rarr; 21.45%). We propose catastrophic cancellation inside the central-difference operator as the cause.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="thumb" aria-hidden="true">Keras<br>&darr; hls4ml<br>&darr; Vitis HLS<br>&darr; Vivado<br>&darr; ZCU104</div>
+        <div>
+          <a class="title" href="https://github.com/anubhavsinha201/jepasafe-fpga">JEPASafe: A 1D CNN + LSTM Accelerator on FPGA</a>
+          <p><b>Anubhav Sinha</b></p>
+          <p><em>Independent project</em>, 2026</p>
+          <p class="links"><a href="https://github.com/anubhavsinha201/jepasafe-fpga">code</a></p>
+          <p class="desc">Human activity recognition from a 6-axis IMU, trained in Keras and taken through hls4ml, Vitis HLS and Vivado to a bitstream for the ZCU104. 16-bit fixed point costs 0.136 accuracy points (90.77% vs 90.91%), and the design closes timing at 100 MHz on 6.6% of the chip's LUTs with 1.6 ms inference latency.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="thumb"><img src="images/arogyax.png" alt="Sensitivity against false-positive rate for the FP32 and INT8 ECG models"></div>
+        <div>
+          <a class="title" href="https://github.com/anubhavsinha201/CONGNIVISTA">ArogyaX: Offline Cardiac Screening for Doorstep Healthcare</a>
+          <p><b>Anubhav Sinha</b> &amp; team</p>
+          <p><em>PEC Hacks 4.0</em> &middot; <span class="award">Top 5 + ElevenLabs Track Prize</span></p>
+          <p class="links"><a href="https://github.com/anubhavsinha201/CONGNIVISTA">code</a></p>
+          <p class="desc">An offline atrial-fibrillation screening tool for door-to-door health workers. A &#8377;2,500 ESP32 ECG sensor streams over BLE to an Android app that runs an 84.8 KB INT8 model on-device, stores AES-256 encrypted records, and speaks the result in Tamil. I built the ECG classifier, a 1D CNN with residual connections trained on CinC 2017, and quantized it for the phone.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="thumb" aria-hidden="true">ESP32<br>&darr; ARIMAX<br>&darr; XGBoost<br>&darr; SMS + voice</div>
+        <div>
+          <span class="title">HydroMind Sentinel: Flood Forecasting &amp; Sewer Hazard Monitoring</span>
+          <p><b>Anubhav Sinha</b> &amp; team</p>
+          <p><em>HackPrix Season 3</em>, 2026 &middot; <span class="award">1st Place, Hardware/IoT Track</span></p>
+          <p class="desc">ESP32 ultrasonic sensors feed a two-stage pipeline: ARIMAX(1,1,1) with rainfall and methane covariates forecasts the water level, then a calibrated XGBoost classifier assigns one of four risk levels. Alerts go out automatically through n8n with Gemini-written reports, Telugu speech from Sarvam AI, and Twilio SMS and voice calls, 3.4 s from detection to notification.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="thumb" aria-hidden="true">YAMNet<br>&darr; int8 TFLite<br>&darr; ESP32-S3<br>&lt; 50 ms</div>
+        <div>
+          <span class="title">SAAK-Guard: Wearable Distress Detection with Live Audio/Video Streaming</span>
+          <p><b>Anubhav Sinha</b> &amp; team</p>
+          <p><em>NMIT Hacks</em>, 2026 &middot; <span class="award">Overall Top 10</span> (64 finalist teams, 7,100+ registrations)</p>
+          <p class="desc">A YAMNet-based audio model, quantized to int8 TFLite, runs on an ESP32-S3 in under 50 ms while dual-core FreeRTOS firmware streams 10 FPS MJPEG video and 16 kHz PCM audio to a Railway-hosted WebSocket backend. I led execution with three teammates through the 48-hour finale.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="thumb" aria-hidden="true">voice<br>&darr; ECDSA<br>&darr; Sepolia</div>
+        <div>
+          <span class="title">AegisVox: Voice-Gated Wallet on Ethereum Sepolia</span>
+          <p><b>Anubhav Sinha</b> &amp; team</p>
+          <p><em>Ethereum Build Sprint, NIT Trichy</em> &middot; <span class="award">1st Place</span></p>
+          <p class="desc">A wallet prototype that authorizes transactions with client-side voice verification, ECDSA signatures and expiring session keys. Spoken challenges are single-use and expire after five minutes, guardian recovery is timelocked, and biometric processing stays on the device, so only SHA-256 commitments go on-chain. I built the backend and infrastructure.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+</main>
+</div>
+</body>
+</html>
